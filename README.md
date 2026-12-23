@@ -148,7 +148,7 @@ Le projet est en développement actif. Les contributions sont les bienvenues : i
 - pas de commit direct sur `main`
 - ne jamais versionner `.env.local`, secrets, `vendor/`, `node_modules/`
 
-Le détail des conventions (PHP, Vue, API) est dans [`CLAUDE.md`](./CLAUDE.md).
+Le détail des conventions (PHP, Vue, API) est dans [`AGENTS.md`](./AGENTS.md).
 
 ## Licence
 
